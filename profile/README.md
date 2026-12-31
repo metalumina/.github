@@ -10,8 +10,10 @@
 
 We build our portfolio sites and experiment with ways to sequence photographs by color. All five of our private repositories received updates in December 2026.
 
-![Five private repositories and 51 distinct commits since September 2021. The 13 gold frames represent commits in November and December 2026 through December 28.](./assets/contact-sheet.svg)
+![Five private repositories and 53 distinct commits since September 2021. The 15 gold frames represent commits in November and December 2026 through December 29.](./assets/contact-sheet.svg)
 
-*One frame per default-branch commit from September 2021 through December 28, 2026. Gold marks the 13 commits in November and December 2026.*
+*One frame per default-branch commit from September 2021 through December 29, 2026. Gold marks the 15 commits in November and December 2026.*
 
 [Visit the studio](https://metalumina.studio/) · [Plan a shoot](https://metalumina.studio/#contact)
+
+<!-- org-activity:v1 bd91dc8e4df2a545be595dbe ef7001c6a3c7e8ccfcd2cf7a -->
